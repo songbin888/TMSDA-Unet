@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.ckpt
+save_weights/
+results_compare/
+train_utils/results*.txt
+train_utils/training_log*.txt
+train_utils/progress.png
